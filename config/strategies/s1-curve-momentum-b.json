@@ -1,0 +1,11 @@
+{
+  "strategy": "s1-curve-momentum",
+  "variant": "b-early",
+  "params": {
+    "maxAgeSec": 300, "minProgress": 0.03, "maxProgress": 0.3, "windowSec": 30,
+    "minVelocity": 0.06, "minBuyers": 6, "buyersRising": true, "minNetSol": 0.8, "maxSellShare": 0.4,
+    "takeProfitX": 3, "trailArmX": 1.6, "trailPct": 0.3, "stopLossPct": 0.35, "maxHoldSec": 900,
+    "stallSec": 90, "minHoldBeforeStallSec": 45
+  },
+  "filters": { "maxTop10Share": 0.35 }
+}

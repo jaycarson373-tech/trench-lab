@@ -1,0 +1,8 @@
+{
+  "wallets": [
+    { "slot": 1, "label": "W1 curve momentum", "config": "s1-curve-momentum.json", "limits": { "tradeUsd": 1 } },
+    { "slot": 2, "label": "W2 graduation", "config": "s2-graduation.json", "limits": { "tradeUsd": 1 } },
+    { "slot": 7, "label": "W7 curve momentum (early variant)", "config": "s1-curve-momentum-b.json", "limits": { "tradeUsd": 1 } },
+    { "slot": 8, "label": "W8 graduation (late variant)", "config": "s2-graduation-b.json", "limits": { "tradeUsd": 1 } }
+  ]
+}

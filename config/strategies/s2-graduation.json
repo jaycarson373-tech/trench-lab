@@ -1,0 +1,11 @@
+{
+  "strategy": "s2-graduation",
+  "variant": "a",
+  "params": {
+    "minProgress": 0.8, "maxProgress": 0.95, "maxAgeSec": 21600, "windowSec": 120,
+    "minBuyers": 12, "minNetSol": 2, "minVelocity": 0.01,
+    "sellAfterMigrationSec": 20, "migrationTimeoutSec": 900, "curveDropPct": 0.08,
+    "takeProfitX": 1.8, "trailArmX": 1.3, "trailPct": 0.2, "stopLossPct": 0.2, "maxHoldSec": 1800
+  },
+  "filters": {}
+}

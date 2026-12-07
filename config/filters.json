@@ -1,0 +1,15 @@
+{
+  "requireAuthoritiesRevoked": true,
+  "maxTop10Share": 0.30,
+  "maxDevShare": 0.08,
+  "maxDevSoldShare": 0.5,
+  "rejectBundled": true,
+  "maxBundleWallets": 4,
+  "maxBundleShare": 0.15,
+  "minProgress": 0.02,
+  "maxProgress": 1,
+  "minAgeSec": 20,
+  "maxAgeSec": 21600,
+  "requireSellable": true,
+  "rejectMayhem": false
+}

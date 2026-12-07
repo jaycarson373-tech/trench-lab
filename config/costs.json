@@ -1,0 +1,11 @@
+{
+  "pumpFeeBps": 125,
+  "pumpSwapFeeBps": 30,
+  "jupiterFeeBps": 0,
+  "pumpPortalFeeBps": 50,
+  "priorityFeeSol": 0.0001,
+  "jitoTipSol": 0.0001,
+  "baseFeeSol": 0.000005,
+  "ataRentSol": 0.00203928,
+  "failedTxRate": 0.08
+}
